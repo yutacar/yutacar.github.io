@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="DEG1 Mini MeshFrame v18.3 は試作中のeGPUケースです。3Dで組立順と金具の位置を確認できます。"><title>DEG1 Mini MeshFrame　組立ガイド ｜ v18.3 試作中</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><button id="home" onclick="go(0)" aria-label="DEG1 Mini MeshFrame 試作中・表紙"><svg viewBox="0 0 34 36" width="33" height="35" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M17 2 32 10.5v15L17 34 2 25.5v-15Z M2 10.5 17 19l15-8.5M17 19v15M10 6l15 8.5v7"/></svg>DEG1<span class="brand">Mini MeshFrame</span> <small>v18.3</small><b class="prototype">試作中</b></button>
+<nav><button id="readMode" onclick="toggleStory()" title="スクロール表示を切り替える" aria-pressed="false">スクロール</button><button onclick="menu('steps')" id="steps">手順一覧</button><button onclick="menu('parts')" id="parts">部品表</button><button onclick="menu('bolts')" id="bolts">ねじ検索</button></nav></header>
+<div id="shell">
+<section id="bench"><canvas id="model" aria-label="回転できる3D組立図"></canvas><div id="pins"></div>
+<div id="tools"><select id="view" aria-label="視点"><option value="auto">推奨視点</option><option value="front">正面</option><option value="back">背面</option><option value="left">左側</option><option value="right">右側</option><option value="top">上面</option><option value="bottom">底面</option></select><button id="see" onclick="mode('see')">透視</button><button id="explode" onclick="mode('explode')">分解</button><button id="metal" onclick="mode('metal')">金具</button></div>
+<div id="focus" hidden></div><div id="bottom"><button id="replay" onclick="replay()">再生</button><span id="legend"></span><div id="cam"><button onclick="mag(.8)" aria-label="縮小">−</button><button onclick="resetView()" aria-label="視点を戻す" id="reset"></button><button onclick="mag(1.25)" aria-label="拡大">＋</button></div></div>
+<div id="no3d" hidden>3D表示にはWebGL対応ブラウザが必要です。手順と金具の断面図はそのまま読めます。</div></section>
+<aside><div id="track"></div><div id="story" tabindex="0" aria-label="スクロール組立ガイド" hidden></div><main id="page"></main><footer id="foot"></footer></aside>
+</div>
+<dialog id="dialog"><div id="dh"><strong id="title"></strong><button aria-label="閉じる" onclick="dlg.close()">✕</button></div><div id="contents"></div></dialog>
+<script src="three.min.js"></script><script src="data.js"></script><script src="app.js"></script></body></html>
