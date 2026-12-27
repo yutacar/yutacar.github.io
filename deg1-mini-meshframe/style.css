@@ -44,3 +44,7 @@ dialog{width:min(620px,94vw);max-height:85dvh;border:0;border-radius:16px;paddin
 .door-link{margin:4px 0 12px;gap:8px}
 .entry span{min-width:56px;flex-shrink:0}
 .entry small{flex-shrink:0}
+
+.route-control{display:grid;gap:8px;margin:14px 0}
+.route-control button{justify-content:center;gap:6px;color:var(--teal);width:100%}
+.route-control small{line-height:1.65;color:#506675}
