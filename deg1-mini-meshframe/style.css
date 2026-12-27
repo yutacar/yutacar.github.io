@@ -39,3 +39,8 @@ dialog{width:min(620px,94vw);max-height:85dvh;border:0;border-radius:16px;paddin
 @media(max-width:850px){.prototype{font-size:10px;padding:3px 5px;margin-left:3px}.prototype-note{margin:10px 0;padding:8px 11px}.prototype-note p{font-size:12px}}
 @media(max-width:420px){#home svg{display:none}nav button{padding-inline:3px}#home{font-size:14px;padding-inline:1px}header{padding-inline:6px}}
 @media(max-width:340px){nav button{font-size:10px}#home .prototype{margin:0;padding:3px}}
+
+.travel input{width:100%;margin:14px 0 0;accent-color:var(--teal)}
+.door-link{margin:4px 0 12px;gap:8px}
+.entry span{min-width:56px;flex-shrink:0}
+.entry small{flex-shrink:0}
